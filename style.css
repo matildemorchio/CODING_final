@@ -1,0 +1,1075 @@
+/* ========================================
+   MATI'S PLAYROOM
+   ======================================== */
+
+/* Reference:
+https://www.w3schools.com/css/css_float.asp
+*/
+
+
+/* GENERAL STYLE */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 35px 15px;
+  min-height: 100vh;
+  background: #a9f9ed;
+  color: #e2c2ff;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.page {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+
+/* ========================================
+   FLOWER BACKGROUND
+   ======================================== */
+
+#garden-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#garden-container canvas {
+  display: block;
+}
+
+
+/* ========================================
+   HEADER
+   ======================================== */
+
+.site-header {
+  margin-bottom: 30px;
+}
+
+.top-note {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  color: #7424db;
+}
+
+h1 {
+  margin: 10px 0;
+  font-size: 60px;
+  color: #fbff00;
+  letter-spacing: -3px;
+  text-shadow: 3px 3px #ff79bd;
+}
+
+.subtitle {
+  font-size: 13px;
+  letter-spacing: 4px;
+  font-weight: bold;
+  color: #a51b79;
+}
+
+.intro-line {
+  font-size: 15px;
+  color: #76245f;
+}
+
+.flower-instruction {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #ffe36d;
+  border: 2px solid #7424db;
+  border-radius: 20px;
+  color: #7424db;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+
+/* ========================================
+   GAMING CONSOLE
+   ======================================== */
+
+.console {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  min-height: 690px;
+  margin: auto;
+  padding: 24px;
+
+  background: linear-gradient(
+    145deg,
+    #ff92ce,
+    #a58aff
+  );
+
+  border: 4px solid #57268c;
+  border-radius: 45px 45px 65px 65px;
+
+  box-shadow:
+    8px 12px 0 #7947bd,
+    0 25px 40px rgba(77, 49, 94, 0.15);
+}
+
+
+/* CONSOLE TOP */
+
+.console-top {
+  overflow: auto;
+  padding: 0 12px 18px;
+}
+
+.brand {
+  float: left;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #57268c;
+}
+
+.power-light {
+  float: right;
+  width: 12px;
+  height: 12px;
+  background: #a3ff55;
+  border: 2px solid #57268c;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #c5f58b;
+}
+
+
+/* ========================================
+   CONSOLE SCREEN
+   ======================================== */
+
+.screen-frame {
+  padding: 12px;
+  background: #574364;
+  border: 3px solid #795b8e;
+  border-radius: 23px;
+}
+
+.screen {
+  position: relative;
+  min-height: 420px;
+  background: #fff6d9;
+  border: 3px solid #ffcf48;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+
+/* SCREEN PAGES */
+
+.screen-page {
+  display: none;
+  min-height: 414px;
+  padding: 24px 18px;
+}
+
+.screen-page.active {
+  display: block;
+}
+
+.screen-label {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #68239e;
+}
+
+.pixel-stars {
+  margin: 8px;
+  font-size: 24px;
+  color: #ec4899;
+}
+
+.screen-page h2 {
+  color: #7424db;
+}
+
+
+/* DIFFERENT PAGE COLOURS */
+
+#welcome {
+  background: #fff6d9;
+}
+
+#menu {
+  background: #e9d8ff;
+}
+
+#about {
+  background: #ffe0ef;
+}
+
+#story {
+  background: #d8f5ff;
+}
+
+#creative {
+  background: #e7f9b9;
+}
+
+#game {
+  background: #e4d4ff;
+}
+
+#results {
+  background: #ffe3a8;
+}
+
+#secret {
+  background: #ffc9e7;
+}
+
+
+/* ========================================
+   WELCOME PAGE
+   ======================================== */
+
+.welcome-photo {
+  display: block;
+  width: 160px;
+  height: auto;
+  margin: 15px auto;
+  border: 5px solid white;
+  border-radius: 18px;
+  box-shadow: 5px 5px #ff81bf;
+}
+
+.welcome-logo {
+  margin: 15px 0;
+  font-size: 52px;
+  line-height: 1;
+  color: #a52ae2;
+  letter-spacing: -3px;
+  text-shadow: 3px 3px #ff9dce;
+  cursor: pointer;
+}
+
+.welcome-copy {
+  font-size: 13px;
+}
+
+
+/* MAIN BUTTON */
+
+.main-button {
+  display: block;
+  margin: 15px auto;
+  padding: 12px 24px;
+  background: #ff79bd;
+  color: #42145f;
+  border: 2px solid #752a99;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+  box-shadow: 0 4px 0 #752a99;
+}
+
+.main-button:hover {
+  background: #ffe36d;
+}
+
+.main-button:active {
+  box-shadow: none;
+}
+
+
+/* ========================================
+   SUNRISE ANIMATION
+   ======================================== */
+
+#welcome-animation {
+  width: 100%;
+  max-width: 360px;
+  margin: 15px auto;
+  overflow: hidden;
+  border: 3px solid #a855f7;
+  border-radius: 12px;
+  background: #7424db;
+}
+
+#welcome-animation canvas {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  cursor: pointer;
+}
+
+
+/* ========================================
+   MAIN MENU
+   ======================================== */
+
+#menu h2 {
+  margin: 15px 0 20px;
+  font-size: 25px;
+}
+
+.menu-grid {
+  width: 100%;
+  overflow: auto;
+}
+
+
+/* FLOATING MENU CARDS */
+
+.menu-card {
+  float: left;
+  width: 48%;
+  min-height: 130px;
+  margin: 1%;
+  padding: 15px 5px;
+  color: #43205e;
+  border: 2px solid #7133a4;
+  border-radius: 15px;
+  box-shadow: 0 4px 0 #b896dd;
+}
+
+.menu-card span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 30px;
+}
+
+.menu-card strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.menu-card small {
+  display: block;
+  font-size: 11px;
+}
+
+
+/* MENU COLOURS */
+
+.menu-card:nth-child(1) {
+  background: #ffacd9;
+}
+
+.menu-card:nth-child(2) {
+  background: #a2ebff;
+}
+
+.menu-card:nth-child(3) {
+  background: #ffe36d;
+}
+
+.menu-card:nth-child(4) {
+  background: #c5f58b;
+}
+
+.menu-card:hover {
+  background: #ffffff;
+  border-color: #ec4899;
+}
+
+.menu-footer {
+  clear: both;
+  margin-top: 22px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+
+/* ========================================
+   CONTENT PAGES
+   ======================================== */
+
+.content-page h2 {
+  margin: 15px 0;
+  font-size: 25px;
+  color: #7424db;
+}
+
+.section-intro {
+  margin: 10px 0 20px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* ========================================
+   ABOUT ME
+   ======================================== */
+
+.about-layout {
+  width: 100%;
+  margin-top: 15px;
+  overflow: auto;
+  text-align: left;
+}
+
+
+/* FLOATING PORTRAIT */
+
+.portrait {
+  float: left;
+  width: 36%;
+  margin: 0 5% 12px 0;
+  padding: 8px;
+  background: #fff3e4;
+  border: 2px solid #d8b0ca;
+  border-radius: 8px;
+  box-shadow: 4px 4px #ff9dce;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.portrait p {
+  margin: 8px 0 3px;
+  font-size: 11px;
+  text-align: center;
+  color: #a51b79;
+  font-style: italic;
+}
+
+.about-text {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.about-text p {
+  margin-top: 0;
+}
+
+.highlight {
+  padding: 12px;
+  background: #ffb9df;
+  border-radius: 10px;
+  color: #7623a0;
+  font-weight: bold;
+}
+
+
+/* ========================================
+   MY STORY
+   ======================================== */
+
+.fact-grid {
+  width: 100%;
+  overflow: auto;
+}
+
+
+/* FLOATING MEMORY CARDS */
+
+.fact-card {
+  float: left;
+  width: 48%;
+  height: 175px;
+  margin: 1%;
+  padding: 12px 8px;
+  border: 2px solid #7133a4;
+  border-radius: 13px;
+  color: #43205e;
+}
+
+.fact-card span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 28px;
+}
+
+.fact-card h3 {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.fact-card p {
+  margin: 6px 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.fact-card small {
+  font-size: 11px;
+  font-style: italic;
+}
+
+.fact-card:hover {
+  border-color: #ec4899;
+  box-shadow: 3px 3px #ec4899;
+}
+
+
+/* MEMORY CARD COLOURS */
+
+.italy {
+  background: #a5efb0;
+}
+
+.canada {
+  background: #ffb0cf;
+}
+
+.pizza {
+  background: #ffe06a;
+}
+
+.ballet {
+  background: #d4b4ff;
+}
+
+.ocean {
+  background: #9ce9ff;
+}
+
+.birthday {
+  background: #ffc38c;
+}
+
+
+/* ========================================
+   CREATIVE SPACE
+   ======================================== */
+
+.creative-card {
+  width: 100%;
+  padding: 20px;
+  background: #fff4b7;
+  border: 2px solid #a855f7;
+  border-radius: 17px;
+  text-align: left;
+}
+
+.creative-icons {
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.creative-icons span {
+  margin: 0 7px;
+}
+
+.creative-card p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.creative-note {
+  margin-top: 18px;
+  padding: 15px;
+  background: #ffacd9;
+  border: 2px solid #a855f7;
+  border-radius: 10px;
+  color: #7424db;
+  text-align: center;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+
+/* ========================================
+   BACK BUTTON
+   ======================================== */
+
+.back-button {
+  clear: both;
+  display: block;
+  margin: 20px auto 5px;
+  padding: 10px 18px;
+  background: #d9c2ff;
+  color: #49216d;
+  border: 2px solid #a855f7;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.back-button:hover {
+  background: #ff79bd;
+}
+
+
+/* ========================================
+   CATCH THE FALLING HEARTS GAME
+   ======================================== */
+
+.game-stats {
+  width: 100%;
+  max-width: 360px;
+  margin: 15px auto;
+  overflow: auto;
+}
+
+
+/* FLOATING SCORE BOXES */
+
+.game-stats div {
+  float: left;
+  width: 31.33%;
+  margin: 1%;
+  padding: 10px 5px;
+  border: 2px solid #a855f7;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.score-box {
+  background: #ffacd9;
+}
+
+.timer-box {
+  background: #ffe36d;
+}
+
+.best-box {
+  background: #c5f58b;
+}
+
+.game-stats strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 24px;
+  color: #7424db;
+}
+
+
+/* GAME CANVAS */
+
+#game-container {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  min-height: 240px;
+  margin: 15px auto;
+  overflow: hidden;
+  background: #d8f5ff;
+  border: 3px solid #a855f7;
+  border-radius: 15px;
+}
+
+#game-container canvas {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  cursor: crosshair;
+}
+
+
+/* GAME START SCREEN */
+
+#game-message {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffd6ec;
+  color: #7424db;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#game-message span {
+  font-size: 45px;
+}
+
+#game-message p {
+  margin: 10px 0;
+}
+
+#game-message small {
+  margin: 5px 10px;
+  font-size: 11px;
+}
+
+
+/* GAME START BUTTON */
+
+#game-start-button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #ffe36d;
+  color: #7424db;
+  border: 2px solid #7424db;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  box-shadow: 0 4px 0 #7424db;
+}
+
+#game-start-button:hover {
+  background: #c5f58b;
+}
+
+.game-hint {
+  clear: both;
+  margin: 15px 0;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #7424db;
+}
+
+
+/* ========================================
+   GAME RESULTS
+   ======================================== */
+
+.result-card {
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff4b7;
+  border: 3px solid #a855f7;
+  border-radius: 15px;
+}
+
+.result-card p {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.result-card strong {
+  font-size: 60px;
+  color: #ec4899;
+}
+
+#result-message {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #7424db;
+}
+
+
+/* ========================================
+   SECRET PAGE
+   ======================================== */
+
+.secret-heart {
+  margin: 20px;
+  font-size: 65px;
+}
+
+.secret-message {
+  max-width: 300px;
+  margin: 15px auto;
+  padding: 20px;
+  background: #fff4b7;
+  border: 2px solid #a855f7;
+  border-radius: 12px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   CONSOLE CONTROLS
+   ======================================== */
+
+.controls {
+  overflow: auto;
+  padding: 32px 25px 25px;
+}
+
+
+/* DIRECTION PAD */
+
+.dpad {
+  float: left;
+  position: relative;
+  width: 100px;
+  height: 100px;
+}
+
+.dpad button,
+.dpad-center {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  background: #5820a0;
+  color: #e2d1f4;
+  border: none;
+}
+
+.dpad-up {
+  top: 0;
+  left: 33px;
+  border-radius: 7px 7px 0 0;
+}
+
+.dpad-down {
+  bottom: 0;
+  left: 33px;
+  border-radius: 0 0 7px 7px;
+}
+
+.dpad-left {
+  top: 33px;
+  left: 0;
+  border-radius: 7px 0 0 7px;
+}
+
+.dpad-right {
+  top: 33px;
+  right: 0;
+  border-radius: 0 7px 7px 0;
+}
+
+.dpad-center {
+  top: 33px;
+  left: 33px;
+}
+
+.dpad button:hover {
+  background: #a855f7;
+}
+
+
+/* A AND B BUTTONS */
+
+.action-buttons {
+  float: right;
+  margin-top: 20px;
+  transform: rotate(-20deg);
+}
+
+.action-btn {
+  width: 50px;
+  height: 50px;
+  margin: 0 5px;
+  border: 3px solid #752a99;
+  border-radius: 50%;
+  color: #57268c;
+  font-size: 17px;
+  font-weight: bold;
+  box-shadow: 0 5px 0 #752a99;
+}
+
+#a-button {
+  background: #ff75b8;
+}
+
+#b-button {
+  background: #ffdc52;
+}
+
+.action-btn:hover {
+  background: #c5f58b !important;
+}
+
+.action-btn:active {
+  box-shadow: none;
+}
+
+
+/* SELECT AND START */
+
+.bottom-controls {
+  clear: both;
+  padding-bottom: 25px;
+  text-align: center;
+}
+
+.bottom-controls button {
+  margin: 0 8px;
+  padding: 8px 17px;
+  background: #7424db;
+  color: white;
+  border: 2px solid #57268c;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 3px 0 #57268c;
+}
+
+.bottom-controls button:hover {
+  background: #ec4899;
+}
+
+
+/* CONSOLE SPEAKER */
+
+.speaker {
+  position: absolute;
+  bottom: 30px;
+  right: 28px;
+  transform: rotate(-35deg);
+}
+
+.speaker span {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin: 1px;
+  background: #74568d;
+  border-radius: 50%;
+}
+
+.console-star {
+  position: absolute;
+  left: 30px;
+  bottom: 25px;
+  color: #ffe36d;
+  font-size: 28px;
+}
+
+
+/* ========================================
+   FOOTER
+   ======================================== */
+
+footer {
+  margin-top: 35px;
+  color: #66229e;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+footer p {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #ffacd9;
+  border: 2px solid #7424db;
+  border-radius: 20px;
+}
+
+footer small {
+  display: block;
+  font-size: 10px;
+}
+
+
+/* ========================================
+   SMALLER SCREENS
+   ======================================== */
+
+@media (max-width: 500px) {
+
+  body {
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 38px;
+    letter-spacing: -2px;
+  }
+
+  .console {
+    padding: 15px;
+    border-radius: 35px 35px 50px 50px;
+  }
+
+  .screen-frame {
+    padding: 7px;
+  }
+
+  .screen-page {
+    min-height: 444px;
+    padding: 20px 10px;
+  }
+
+  .menu-card {
+    min-height: 140px;
+  }
+
+  .menu-card strong {
+    font-size: 12px;
+  }
+
+  .about-text {
+    font-size: 12px;
+  }
+
+  .fact-card {
+    height: 210px;
+    padding: 9px 5px;
+  }
+
+  .fact-card h3 {
+    font-size: 12px;
+  }
+
+  .controls {
+    padding: 28px 5px 20px;
+  }
+
+  .action-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .creative-icons {
+    font-size: 22px;
+  }
+
+  .creative-icons span {
+    margin: 0 3px;
+  }
+
+  .speaker {
+    right: 15px;
+    bottom: 20px;
+  }
+
+  .console-star {
+    left: 15px;
+    bottom: 15px;
+  }
+
+}
+#game-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  overflow: hidden;
+}
+
+#game-container canvas {
+  position: static !important;
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto !important;
+}

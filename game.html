@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Mati's Playroom - Pong</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+
+</head>
+
+<body>
+
+  <div id="garden-container"></div>
+
+  <main class="page">
+
+    <header class="site-header">
+
+      <p class="top-note">
+        MATILDE MORCHIO PRESENTS
+      </p>
+
+      <h1>Mati's PLAYROOM 💜</h1>
+
+      <p class="subtitle">
+        ♡ MATI'S LITTLE WORLD ♡
+      </p>
+
+      <p class="intro-line">
+        Welcome to my own little world!
+      </p>
+
+      <p class="flower-instruction">
+        ✿ CLICK ANYWHERE OUTSIDE THE CONSOLE
+        TO PLANT FLOWERS ✿
+      </p>
+
+    </header>
+
+    <section class="console">
+
+      <div class="console-top">
+
+        <span class="brand">
+          MATI'S WORLD ®
+        </span>
+
+        <span class="power-light"></span>
+
+      </div>
+
+      <div class="screen-frame">
+
+        <div class="screen">
+
+          <section class="screen-page content-page active"
+                   id="game">
+
+            <p class="screen-label">
+              BONUS LEVEL · HAVE SOME FUN
+            </p>
+
+            <h2>Let's Play Pong! 🕹️</h2>
+
+            <p class="section-intro">
+              Challenge a friend!
+            </p>
+
+            <div id="game-container">
+
+              <iframe src="pong.html"
+                      title="Pong Game"
+                      width="400"
+                      height="400"
+                      style="border: none; max-width: 100%;">
+              </iframe>
+
+            </div>
+
+            <p class="game-hint">
+              PLAYER 1: W / S
+            </p>
+
+            <p class="game-hint">
+              PLAYER 2: ↑ / ↓
+            </p>
+
+            <p class="game-hint">
+              CLICK TO START!
+            </p>
+
+            <a class="back-button" href="menu.html">
+              ← BACK TO MENU
+            </a>
+
+          </section>
+
+        </div>
+
+      </div>
+
+      <div class="controls">
+
+        <div class="dpad">
+
+          <button class="dpad-up"
+                  onclick="window.location.href='about.html'">
+            ▲
+          </button>
+
+          <button class="dpad-left"
+                  onclick="window.location.href='story.html'">
+            ◀
+          </button>
+
+          <span class="dpad-center"></span>
+
+          <button class="dpad-right"
+                  onclick="window.location.href='creative.html'">
+            ▶
+          </button>
+
+          <button class="dpad-down"
+                  onclick="window.location.href='game.html'">
+            ▼
+          </button>
+
+        </div>
+
+        <div class="action-buttons">
+
+          <button class="action-btn" id="b-button"
+                  onclick="window.location.href='menu.html'">
+            B
+          </button>
+
+          <button class="action-btn" id="a-button"
+                  onclick="window.location.href='game.html'">
+            A
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="bottom-controls">
+
+        <button id="select-button"
+                onclick="window.location.href='secrets.html'">
+          SELECT
+        </button>
+
+        <button id="console-start"
+                onclick="window.location.href='index.html'">
+          START
+        </button>
+
+      </div>
+
+      <div class="speaker">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </div>
+
+      <span class="console-star">✦</span>
+
+    </section>
+
+    <footer>
+
+      <p>ALLA PROSSIMA! 🦋</p>
+
+      <small>
+        MADE WITH ♡ BY MATILDE
+      </small>
+
+    </footer>
+
+  </main>
+
+  <script src="garden.js"></script>
+
+</body>
+
+</html>
