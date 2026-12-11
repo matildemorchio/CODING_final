@@ -1,7 +1,7 @@
 function setup() {
   let canvas = createCanvas(windowWidth, windowHeight);
   canvas.parent("garden-container");
-
+canvas.mousePressed(plantFlower);
   background("#A9F9ED");
   noStroke();
 
@@ -13,7 +13,7 @@ function setup() {
 function draw() {
 }
 
-function mousePressed() {
+function plantFlower() {
   flower(mouseX, mouseY);
 }
 
