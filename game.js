@@ -1,29 +1,100 @@
-let game = function(p) {
+let ballX = 200;
+let ballY = 200;
+let speedX = 3;
+let speedY = 2;
 
-  p.setup = function() {
-    let canvas = document.getElementById("pong-canvas");
-    p.createCanvas(400, 400, p.P2D, canvas);
-  };
+let player1 = 160;
+let player2 = 160;
 
-  p.draw = function() {
-    p.background(0);
-    p.fill(255);
-    p.circle(200, 200, 50);
-  };
+let score1 = 0;
+let score2 = 0;
 
-};
+let playing = false;
 
-new p5(game);
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(0);
+
+  stroke(100);
+  line(200, 0, 200, 400);
+
+  noStroke();
+  fill(255);
+
+  rect(15, player1, 10, 80);
+  rect(375, player2, 10, 80);
+
+  circle(ballX, ballY, 15);
+
+  textSize(24);
+  textAlign(CENTER);
+  text(score1, 150, 35);
+  text(score2, 250, 35);
+
+  if (playing === false) {
+    textSize(18);
+    text("CLICK TO START", 200, 250);
+  }
+
+  if (playing === true) {
+
+    if (keyIsDown(87) && player1 > 0) {
+      player1 = player1 - 5;
+    }
+
+    if (keyIsDown(83) && player1 < 320) {
+      player1 = player1 + 5;
+    }
+
+    if (keyIsDown(UP_ARROW) && player2 > 0) {
+      player2 = player2 - 5;
+    }
+
+    if (keyIsDown(DOWN_ARROW) && player2 < 320) {
+      player2 = player2 + 5;
+    }
+
+    ballX = ballX + speedX;
+    ballY = ballY + speedY;
+
+    if (ballY < 8 || ballY > 392) {
+      speedY = -speedY;
+    }
+
+    if (ballX < 33 && ballX > 15 &&
+        ballY > player1 && ballY < player1 + 80 &&
+        speedX < 0) {
+      speedX = -speedX;
+    }
+
+    if (ballX > 367 && ballX < 385 &&
+        ballY > player2 && ballY < player2 + 80 &&
+        speedX > 0) {
+      speedX = -speedX;
+    }
+
+    if (ballX < 0) {
+      score2 = score2 + 1;
+      resetBall();
+    }
+
+    if (ballX > 400) {
+      score1 = score1 + 1;
+      resetBall();
+    }
+  }
+}
+
 function resetBall() {
-  ballPosX = width / 2;
-  ballPosY = height / 2;
-  ballSpeedX = random([-3, 3]);
-  ballSpeedY = random([-1, 1]);
+  ballX = 200;
+  ballY = 200;
+  speedX = -speedX;
+  playing = false;
 }
 
 function mousePressed() {
-  if (isLooping() === false) {
-    resetBall();
-    loop();
-  }
+  playing = true;
 }
