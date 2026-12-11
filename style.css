@@ -48,7 +48,7 @@ button {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  pointer-events: none;
+ pointer-events: auto;
   z-index: 0;
 }
 
@@ -311,13 +311,13 @@ h1 {
   background: #7424db;
 }
 
-#welcome-animation canvas {
+#welcome-animation iframe {
   display: block;
-  width: 100% !important;
-  height: auto !important;
-  cursor: pointer;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 360 / 200;
+  border: none;
 }
-
 
 /* ========================================
    MAIN MENU
@@ -1057,19 +1057,20 @@ footer small {
   }
 
 }
-#game-container {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+#game-container iframe {
+  display: block;
+  width: 100%;
   height: auto;
-  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  border: none;
 }
 
-#game-container canvas {
-  position: static !important;
-  display: block;
-  margin: 0 auto;
-  max-width: 100%;
-  height: auto !important;
+.page {
+  pointer-events: none;
+}
+
+.site-header,
+.console,
+footer {
+  pointer-events: auto;
 }
