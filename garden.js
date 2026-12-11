@@ -1,108 +1,47 @@
-new p5(function(p) {
+function setup() {
+  let canvas = createCanvas(windowWidth, windowHeight);
+  canvas.parent("garden-container");
 
-  let flowerX = [];
-  let flowerY = [];
-  let flowerSize = [];
-  let flowerColour = [];
+  background("#A9F9ED");
+  noStroke();
 
-  let flowerColours = [
-    "#FF69B4",
-    "#FFB703",
-    "#A855F7",
-    "#FF7849",
-    "#FF4D8D",
-    "#65D65B",
-    "#38BDF8"
-  ];
+  for (let i = 0; i < 65; i++) {
+    flower(random(width), random(height));
+  }
+}
 
-  function addFlower(x, y) {
+function draw() {
+}
 
-    flowerX.push(x);
-    flowerY.push(y);
-    flowerSize.push(p.random(30, 85));
-    flowerColour.push(p.random(flowerColours));
+function mousePressed() {
+  flower(mouseX, mouseY);
+}
 
+function flower(x, y) {
+
+  let size = random(30, 85);
+  let colour = random(0, 4);
+
+  if (colour < 1) {
+    fill("#FF69B4");
+  } else if (colour < 2) {
+    fill("#FFB703");
+  } else if (colour < 3) {
+    fill("#A855F7");
+  } else {
+    fill("#38BDF8");
   }
 
-  p.setup = function() {
+  circle(x, y - size / 3, size / 2);
+  circle(x, y + size / 3, size / 2);
+  circle(x - size / 3, y, size / 2);
+  circle(x + size / 3, y, size / 2);
 
-    let canvas = p.createCanvas(
-      p.windowWidth,
-      p.windowHeight
-    );
+  fill("#FFE66D");
+  circle(x, y, size / 2.5);
 
-    canvas.parent("garden-container");
+  fill("#FFFFFF");
+  circle(x - size / 12, y - size / 12, size / 10);
+}
 
-    for (let i = 0; i < 65; i++) {
-
-      addFlower(
-        p.random(p.width),
-        p.random(p.height)
-      );
-
-    }
-
-  };
-
-  p.draw = function() {
-
-    p.background("#A9F9ED");
-    p.noStroke();
-
-    for (let i = 0; i < flowerX.length; i++) {
-
-      let x = flowerX[i];
-      let y = flowerY[i];
-      let size = flowerSize[i];
-
-      let movement = p.sin(p.frameCount * 0.025 + i) * 3;
-
-      p.fill(flowerColour[i]);
-
-      p.circle(x, y - size / 3 + movement, size / 2);
-
-      p.circle(x, y + size / 3 + movement, size / 2);
-
-      p.circle(x - size / 3, y + movement, size / 2);
-
-      p.circle(x + size / 3, y + movement, size / 2);
-
-      p.fill("#FFE66D");
-
-      p.circle(x, y + movement, size / 2.5);
-
-      p.fill("#FFFFFF");
-
-      p.circle(
-        x - size / 12,
-        y - size / 12 + movement,
-        size / 10
-      );
-
-    }
-
-  };
-
-  document.addEventListener("click", function(event) {
-
-    if (!event.target.closest(".console")) {
-
-      addFlower(
-        event.clientX,
-        event.clientY
-      );
-
-    }
-
-  });
-
-  p.windowResized = function() {
-
-    p.resizeCanvas(
-      p.windowWidth,
-      p.windowHeight
-    );
-
-  };
-
-});
+ 
