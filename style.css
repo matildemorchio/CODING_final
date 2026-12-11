@@ -1074,7 +1074,24 @@ footer small {
 footer {
   pointer-events: auto;
 }
+body {
+  color: #43205E;
+}
+
+h1 {
+  color: #57268C;
+  text-shadow: 3px 3px #FF79BD;
+}
+
+.subtitle {
+  color: #86165D;
+}
+
 .screen {
+  background: #FFF0AB;
+}
+
+#welcome {
   background: linear-gradient(
     135deg,
     #FFBDE5,
@@ -1082,4 +1099,111 @@ footer {
     #B7F5DF,
     #C9B5FF
   );
+}
+
+#menu {
+  background: linear-gradient(
+    135deg,
+    #C9B5FF,
+    #FFDAF0
+  );
+}
+
+#about {
+  background: linear-gradient(
+    135deg,
+    #FFBDE5,
+    #FFF0D5
+  );
+}
+
+#story {
+  background: linear-gradient(
+    135deg,
+    #B5E9FF,
+    #C9B5FF
+  );
+}
+
+#creative {
+  background: linear-gradient(
+    135deg,
+    #B7F5DF,
+    #FFF0AB
+  );
+}
+
+#game {
+  background: linear-gradient(
+    135deg,
+    #C9B5FF,
+    #FFBDE5
+  );
+}
+
+#secret {
+  background: linear-gradient(
+    135deg,
+    #FFBDE5,
+    #C9B5FF
+  );
+}
+
+.screen-page h2 {
+  color: #57268C;
+}
+
+.screen-label {
+  color: #57268C;
+}
+
+.welcome-copy,
+.section-intro,
+.about-text,
+.menu-footer,
+.secret-message {
+  color: #43205E;
+}
+
+.highlight {
+  background: #FFB9DF;
+  color: #57268C;
+}
+
+#creative .fact-card:nth-child(1) {
+  background: #FFBDE5;
+}
+
+#creative .fact-card:nth-child(2) {
+  background: #B5E9FF;
+}
+
+#creative .fact-card:nth-child(3) {
+  background: #C9B5FF;
+}
+
+#creative .fact-card:nth-child(4) {
+  background: #FFF0AB;
+}
+
+.game-hint {
+  color: #57268C;
+}
+
+.back-button {
+  background: #57268C;
+  color: #FFFFFF;
+}
+
+.back-button:hover {
+  background: #FF79BD;
+  color: #43205E;
+}
+
+.dpad button:hover {
+  background: #7424DB;
+}
+
+.bottom-controls button:hover {
+  background: #A51B79;
 }
