@@ -10,10 +10,9 @@
 
   <title>Mati's Playroom</title>
 
- ›
-<link rel="stylesheet" href="style.css">
-<script src="garden.js"></script>
-<script src="sunrise.js"></script>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="p5.min.js"></script>
 
 </head>
 
@@ -40,8 +39,7 @@
       </p>
 
       <p class="flower-instruction">
-        ✿ CLICK ANYWHERE OUTSIDE THE CONSOLE
-        TO PLANT FLOWERS ✿
+        ✿ CLICK THE BACKGROUND TO PLANT FLOWERS ✿
       </p>
 
     </header>
@@ -72,7 +70,7 @@
               A LITTLE WORLD MADE BY
             </p>
 
-            <img src="Maty's_playroom/me1.jpeg"
+            <img src="me1.jpeg"
                  alt="Matilde's self portrait"
                  class="welcome-photo">
 
@@ -85,18 +83,25 @@
               a little bit of everything.
             </p>
 
-           <a class="main-button" id="start-button"
-   href="Maty's_playroom/menu.html">
-  ▶ PRESS START
-</a>
+            <a class="main-button"
+               id="start-button"
+               href="menu.html">
               ▶ PRESS START
-
+            </a>
 
             <p class="screen-label">
               ✦ CLICK THE SKY TO REPLAY THE SUNRISE ✦
             </p>
 
-            <div id="welcome-animation"></div>
+            <div id="welcome-animation">
+
+              <iframe src="sunrise.html"
+                      title="Sunrise Animation"
+                      width="360"
+                      height="200">
+              </iframe>
+
+            </div>
 
           </section>
 
@@ -108,21 +113,25 @@
 
         <div class="dpad">
 
-          <button class="dpad-up" aria-label="About me">
+          <button class="dpad-up"
+                  onclick="window.location.href='about.html'">
             ▲
           </button>
 
-          <button class="dpad-left" aria-label="My story">
+          <button class="dpad-left"
+                  onclick="window.location.href='story.html'">
             ◀
           </button>
 
           <span class="dpad-center"></span>
 
-          <button class="dpad-right" aria-label="Creative space">
+          <button class="dpad-right"
+                  onclick="window.location.href='creative.html'">
             ▶
           </button>
 
-          <button class="dpad-down" aria-label="Game">
+          <button class="dpad-down"
+                  onclick="window.location.href='game.html'">
             ▼
           </button>
 
@@ -130,11 +139,13 @@
 
         <div class="action-buttons">
 
-          <button class="action-btn" id="b-button">
+          <button class="action-btn" id="b-button"
+                  onclick="window.location.href='menu.html'">
             B
           </button>
 
-          <button class="action-btn" id="a-button">
+          <button class="action-btn" id="a-button"
+                  onclick="window.location.href='game.html'">
             A
           </button>
 
@@ -144,11 +155,13 @@
 
       <div class="bottom-controls">
 
-        <button id="select-button">
+        <button id="select-button"
+                onclick="window.location.href='secret.html'">
           SELECT
         </button>
 
-        <button id="console-start">
+        <button id="console-start"
+                onclick="window.location.href='menu.html'">
           START
         </button>
 
@@ -165,10 +178,7 @@
 
       </div>
 
-      <span class="console-star">
-        ✦
-      </span>
-      
+      <span class="console-star">✦</span>
 
     </section>
 
@@ -183,11 +193,9 @@
     </footer>
 
   </main>
-<script src="garden.js"></script>
 
-<script src="Maty's_playroom/garden.js"></script>
-<script src="Maty's_playroom/sunrise.js"></script>
-
+  <script src="garden.js"></script>
 
 </body>
+
 </html>
