@@ -1074,3 +1074,12 @@ footer small {
 footer {
   pointer-events: auto;
 }
+.screen {
+  background: linear-gradient(
+    135deg,
+    #FFBDE5,
+    #FFF0AB,
+    #B7F5DF,
+    #C9B5FF
+  );
+}
