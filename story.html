@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Mati's Playroom - My Story</title>
+
+  <link rel="stylesheet" href="style.css">
+
+<script src="p5.min.js"></script>
+</head>
+
+<body>
+
+  <div id="garden-container"></div>
+
+  <main class="page">
+
+    <header class="site-header">
+
+      <p class="top-note">
+        MATILDE MORCHIO PRESENTS
+      </p>
+
+      <h1>Mati's PLAYROOM 💜</h1>
+
+      <p class="subtitle">
+        ♡ MATI'S LITTLE WORLD ♡
+      </p>
+
+      <p class="intro-line">
+        Welcome to my own little world!
+      </p>
+
+      <p class="flower-instruction">
+        ✿ CLICK ANYWHERE OUTSIDE THE CONSOLE
+        TO PLANT FLOWERS ✿
+      </p>
+
+    </header>
+
+    <section class="console">
+
+      <div class="console-top">
+
+        <span class="brand">
+          MATI'S WORLD ®
+        </span>
+
+        <span class="power-light"></span>
+
+      </div>
+
+      <div class="screen-frame">
+
+        <div class="screen">
+
+          <section class="screen-page content-page active" id="story">
+
+            <p class="screen-label">
+              LEVEL 02 · MY MEMORIES
+            </p>
+
+            <h2>My Story ✧</h2>
+
+            <p class="section-intro">
+              Some memories and facts about me!
+            </p>
+
+            <div class="fact-grid">
+
+              <article class="fact-card italy">
+
+                <span>🇮🇹</span>
+
+                <h3>An Italian at Heart</h3>
+
+                <p>My roots, my culture, my home.</p>
+
+                <small>Mamma mia! 🤌</small>
+
+              </article>
+
+              <article class="fact-card canada">
+
+                <span>🇨🇦</span>
+
+                <h3>Canadian Chapter</h3>
+
+                <p>I lived in Canada for 4 years.</p>
+
+                <small>My second home.</small>
+
+              </article>
+
+              <article class="fact-card pizza">
+
+                <span>🍕</span>
+
+                <h3>Pizza Lover</h3>
+
+                <p>Pizza, the greatest food ever!</p>
+
+                <small>Extra cheese, extra happiness!</small>
+
+              </article>
+
+              <article class="fact-card ballet">
+
+                <span>🩰</span>
+
+                <h3>14 Years of Ballet</h3>
+
+                <p>Discipline, movement and passion.</p>
+
+                <small>
+                  A part of me that will always stay.
+                </small>
+
+              </article>
+
+              <article class="fact-card ocean">
+
+                <span>🌊</span>
+
+                <h3>Sea</h3>
+
+                <p>The beach is my happy place.</p>
+
+                <small>
+                  Anything close to water is
+                  my favourite place!
+                </small>
+
+              </article>
+
+              <article class="fact-card birthday">
+
+                <span>🎂</span>
+
+                <h3>My Birthday</h3>
+
+                <p>2 March 2006</p>
+
+                <small>
+                  Twenty years of becoming me!
+                </small>
+
+              </article>
+
+            </div>
+
+            <a class="back-button" href="menu.html">
+              ← BACK TO MENU
+            </a>
+
+          </section>
+
+        </div>
+
+      </div>
+
+      <div class="controls">
+
+        <div class="dpad">
+
+          <button class="dpad-up"
+                  onclick="window.location.href='about.html'">
+            ▲
+          </button>
+
+          <button class="dpad-left"
+                  onclick="window.location.href='story.html'">
+            ◀
+          </button>
+
+          <span class="dpad-center"></span>
+
+          <button class="dpad-right"
+                  onclick="window.location.href='creative.html'">
+            ▶
+          </button>
+
+          <button class="dpad-down"
+                  onclick="window.location.href='game.html'">
+            ▼
+          </button>
+
+        </div>
+
+        <div class="action-buttons">
+
+          <button class="action-btn" id="b-button"
+                  onclick="window.location.href='menu.html'">
+            B
+          </button>
+
+          <button class="action-btn" id="a-button"
+                  onclick="window.location.href='game.html'">
+            A
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="bottom-controls">
+
+        <button id="select-button"
+                onclick="window.location.href='secret.html'">
+          SELECT
+        </button>
+
+        <button id="console-start"
+                onclick="window.location.href='index.html'">
+          START
+        </button>
+
+      </div>
+
+      <div class="speaker">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </div>
+
+      <span class="console-star">✦</span>
+
+    </section>
+
+    <footer>
+
+      <p>ALLA PROSSIMA! 🦋</p>
+
+      <small>
+        MADE WITH ♡ BY MATILDE
+      </small>
+
+    </footer>
+
+  </main>
+
+  <script src="garden.js"></script>
+
+</body>
+
+</html>
